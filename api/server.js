@@ -16,7 +16,7 @@ const { verifyConnection, sendContactEmails } = require('./services/emailService
 // 2. CONFIGURAÇÕES DO SERVIDOR
 const app = express();
 const PORT = process.env.PORT || 3000;
-
+const isVercel = process.env.VERCEL === '1';
 const allowedOrigins = [
     'http://localhost:5500',
     'http://127.0.0.1:5500',
@@ -24,8 +24,10 @@ const allowedOrigins = [
     'http://127.0.0.1:5501',
     'https://kamseara.github.io'
 ];
-
 app.disable('x-powered-by');
+if (isVercel) {
+    app.set('trust proxy', 1);
+}
 
 // 3. MIDDLEWARES DE SEGURANÇA
 app.use(helmet());
@@ -240,4 +242,8 @@ async function startServer() {
     }
 }
 
-startServer();
+// Inicialização local e exportação para a Vercel
+if (!isVercel && require.main === module) {
+    startServer();
+}
+module.exports = app;
