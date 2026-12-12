@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -8,12 +8,10 @@
       Arena Saúde e Lazer | Soluções integradas em Educação, Saúde e Lazer com
       foco na Melhoria da Qualidade de Vida!
     </title>
-
     <!-- Swiper JS CSS-->
     <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
-
     <!-- Icons link -->
-    <link rel="shortcut icon" type="imagex/png" href="./images/letra-a.png" />
+    <link rel="shortcut icon" type="image/png" href="./images/letra-a.png" />
     <link
       href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
       rel="stylesheet"
@@ -32,70 +30,112 @@
       integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO"
       crossorigin="anonymous"
     />
-
     <!-- CSS link -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-
   <body>
-    <!-- Header -->
-    <header class="header">
-      <nav class="nav container">
-        <div class="nav-left">
-          <a href="#" class="logo-content">
-            <i class="bx bx-spa logo-icon"></i>
-            <span class="logo-text">ArenaSaúdeLazer</span>
+<!-- ==================================================
+     Cabeçalho e navegação
+================================================== -->
+<header class="header">
+  <nav class="nav container" aria-label="Navegação principal">
+    <!-- Identidade visual -->
+    <div class="nav-left">
+      <a href="#home" class="logo-content">
+        <i class="bx bx-spa logo-icon" aria-hidden="true"></i>
+        <span class="logo-text">ArenaSaúdeLazer</span>
+      </a>
+    </div>
+    <!-- Painel de navegação -->
+    <div class="nav-center" id="navigation-menu">
+      <!-- Identidade visual mobile -->
+      <div class="mobile-menu-brand">
+        <i class="bx bx-spa" aria-hidden="true"></i>
+        <span>ArenaSaúdeLazer</span>
+      </div>
+      <!-- Navegação principal -->
+      <ul class="menu-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">Sobre Nós</a></li>
+        <li><a href="#menu" class="nav-link">Projetos</a></li>
+        <li><a href="#brand" class="nav-link">Clientes</a></li>
+      </ul>
+      <!-- Informações complementares do menu mobile -->
+      <div class="mobile-menu-footer">
+        <div class="mobile-menu-shortcuts">
+          <h4>Explore mais</h4>
+          <a href="#brand">Nossos clientes</a>
+          <a href="#review">Depoimentos</a>
+          <a href="#news-contact">Inscreva-se</a>
+          <a href="#contact-container">Fale conosco</a>
+        </div>
+        <div class="mobile-menu-contact">
+          <h4>Vamos conversar?</h4>
+          <a href="tel:+5571988333190">
+            <i class="bx bx-phone"></i>
+            (71) 98833-3190
           </a>
         </div>
-        <!-- Lista barra de navegação -->
-        <div class="nav-center">
-          <ul class="menu-list">
-            <li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">Sobre Nós</a></li>
-            <li><a href="#menu" class="nav-link">Projetos</a></li>
-            <li><a href="#brand" class="nav-link">Blog</a></li>
-          </ul>
-          <!-- Ícones medias sociais -->
+        <div class="mobile-menu-social">
+          <h4>Acompanhe nossas redes</h4>
           <div class="media-icons">
-            <a
-              href="https://www.instagram.com/arena.saude.lazer/"
-              target="_blank"
-              ><i class="fa-brands fa-instagram"></i
-            ></a>
-            <a
-              href="https://www.facebook.com/arena.saude.lazer/?locale=pt_BR"
-              target="_blank"
-              ><i class="fa-brands fa-facebook"></i
-            ></a>
-            <a
-              href="https://api.whatsapp.com/send/?phone=5571988333190&text&type=phone_number&app_absent=0"
-              target="_blank"
-              ><i class="fa-brands fa-whatsapp"></i
-            ></a>
-            <a
-              href="https://www.linkedin.com/in/arena-sa%C3%BAde-e-lazer-827a041b4/?originalSubdomain=br"
-              target="_blank"
-              ><i class="fa-brands fa-linkedin"></i
-            ></a>
-          </div>
-          <!-- Fechar botão -->
-          <i class="bx bx-x navClose-btn"></i>
-        </div>
-        <!-- Telefone -->
-        <div class="nav-right">
-          <div class="contato-content">
-            <i class="bx bx-phone icon-tel"></i>
-            <span class="num-tel">(71)98833-3190</span>
+            <a href="https://www.instagram.com/arena.saude.lazer/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/arena.saude.lazer/?locale=pt_BR"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Facebook">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://wa.me/5571988333190"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/arena-sa%C3%BAde-e-lazer-827a041b4/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
           </div>
         </div>
-
-        <i class="fa-solid fa-bars navOpen-btn"></i>
-      </nav>
-    </header>
-
-    <!-- Sessão Main -->
+        <p class="mobile-menu-copyright">
+          Arena Saúde &amp; Lazer<br>
+          Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+    <!-- Contato desktop -->
+    <div class="nav-right">
+      <a href="tel:+5571988333190" class="contato-content">
+        <i class="bx bx-phone icon-tel"></i>
+        <span class="num-tel">(71) 98833-3190</span>
+      </a>
+    </div>
+    <!-- Botão hambúrguer animado -->
+    <button
+      type="button"
+      class="navOpen-btn menu-toggle"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+      aria-controls="navigation-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <!-- Fundo do menu mobile -->
+    <div class="menu-overlay" aria-hidden="true"></div>
+  </nav>
+</header>
+    <!-- Seção Main -->
     <main>
-      <!-- Sessão Home -->
+      <!-- Seção Home -->
       <section class="home" id="home">
         <div class="home-content">
           <div class="swiper mySwiper">
@@ -111,14 +151,12 @@
                     <h4 class="homeSubt">
                       Montamos o melhor projeto para sua empresa. Vem!
                     </h4>
-                    <h2 class="homeTitle">
+                    <h1 class="homeTitle">
                       Soluções integradas em Educação, Saúde e Lazer com foco na
                       Melhoria da Qualidade de Vida!
-                    </h2>
+                    </h1>
                   </div>
-                  <a href="#brand"
-                    ><button class="button">Saiba mais</button></a
-                  >
+                  <a href="#brand" class="button">Saiba mais</a>
                 </div>
               </div>
               <div class="swiper-slide">
@@ -137,7 +175,7 @@
                       Projetos Personalizados em Educação, Saúde e Lazer
                     </h2>
                   </div>
-                  <a href="#menu"><button class="button">Veja agora</button></a>
+                  <a href="#menu" class="button">Veja agora</a>
                 </div>
               </div>
               <div class="swiper-slide">
@@ -156,9 +194,7 @@
                       A Voz de Quem Confia: Nossos Clientes
                     </h2>
                   </div>
-                  <a href="#review"
-                    ><button class="button">Veja depoimentos</button></a
-                  >
+                  <a href="#review" class="button">Veja depoimentos</a>
                 </div>
               </div>
               <div class="swiper-slide">
@@ -177,9 +213,7 @@
                       Vamos Construir Juntos o Seu Próximo Projeto?
                     </h2>
                   </div>
-                  <a href="#contact-container"
-                    ><button class="button">Entre em contato!</button></a
-                  >
+                  <a href="#contact-container" class="button">Entre em contato!</a>
                 </div>
               </div>
             </div>
@@ -189,13 +223,12 @@
           </div>
         </div>
       </section>
-
-      <!-- Sessão About -->
+      <!-- Seção About -->
       <section class="section about" id="about">
         <div class="about-content">
           <div class="about-imageContent">
             <img
-              src="./images/aboutImg.jpeg"
+              loading="lazy" decoding="async" src="./images/aboutImg.jpeg"
               alt="Imagem do SobreNós"
               class="about-img"
             />
@@ -230,7 +263,7 @@
               </ul>
             </div>
             <div class="about-buttons">
-              <a href="#contact-container"><button class="button">Fale conosco</button></a>
+              <a href="#contact-container" class="button">Fale conosco</a>
               <a href="#brand" class="about-link">
                 <span class="link-text">Veja mais!</span>
                 <i class="fa-solid fa-arrow-right about-arrow"></i>
@@ -239,8 +272,7 @@
           </div>
         </div>
       </section>
-
-      <!-- Sessão Menu -->
+      <!-- Seção Menu -->
       <section class="section menu" id="menu">
         <div class="menu-container">
           <div class="menu-text">
@@ -255,7 +287,7 @@
             <div class="menu-items">
               <div class="menu-item flex">
                 <img
-                  src="./images/menu1.jpg"
+                  loading="lazy" decoding="async" src="./images/menu1.jpg"
                   alt="Primeira imagem dos itens"
                   class="menu-img"
                 />
@@ -273,7 +305,7 @@
               </div>
               <div class="menu-item flex">
                 <img
-                  src="./images/menu2.jpg"
+                  loading="lazy" decoding="async" src="./images/menu2.jpg"
                   alt="Segunda imagem dos itens"
                   class="menu-img"
                 />
@@ -292,7 +324,7 @@
               </div>
               <div class="menu-item flex">
                 <img
-                  src="./images/menu3.jpg"
+                  loading="lazy" decoding="async" src="./images/menu3.jpg"
                   alt="Terceira imagem dos itens"
                   class="menu-img"
                 />
@@ -311,7 +343,7 @@
               </div>
               <div class="menu-item flex">
                 <img
-                  src="./images/menu5.jpg"
+                  loading="lazy" decoding="async" src="./images/menu5.jpg"
                   alt="Quinta imagem dos itens"
                   class="menu-img"
                 />
@@ -352,73 +384,65 @@
           </div>
         </div>
       </section>
-
-      <!-- Sessão Brand -->
+      <!-- Seção Brand -->
       <section class="section brand" id="brand">
         <div class="brand-container container">
           <h4 class="brand-subtitle"><i>Nossos maiores clientes</i></h4>
           <div class="brand-images">
             <div class="brand-image">
               <img
-                src="./images/brand1.png"
+                loading="lazy" decoding="async" src="./images/brand1.png"
                 alt="Logo clientes 1"
                 class="brand-img"
               />
               <span class="title-img"
                 >Sociedade Química e Mineira do Chile</span
               >
-              <br />
-            </div>
+              </div>
             <div class="brand-image">
               <img
-                src="./images/brand2.jpg"
+                loading="lazy" decoding="async" src="./images/brand2.jpg"
                 alt="Logo clientes 2"
                 class="brand-img"
               />
               <span class="title-img">Logística Inteligente</span>
-              <br />
-            </div>
+              </div>
             <div class="brand-image">
               <img
-                src="./images/brand3.png"
+                loading="lazy" decoding="async" src="./images/brand3.png"
                 alt="Logo clientes 3"
                 class="brand-img"
               />
               <span class="title-img">PetroBahia</span>
-              <br />
-            </div>
+              </div>
             <div class="brand-image">
               <img
-                src="./images/brand4.png"
+                loading="lazy" decoding="async" src="./images/brand4.png"
                 alt="Logo clientes 4"
                 class="brand-img"
               />
               <span class="title-img">Copagaz</span>
-              <br />
-            </div>
+              </div>
             <div class="brand-image">
               <img
-                src="./images/brand5.png"
-                alt="Logo clientes 5"
+                loading="lazy" decoding="async" src="./images/brand5.png"
+                alt="Logo do cliente"
                 class="brand-img"
               />
-              <br />
               <span class="title-img">JDE Coffee</span>
             </div>
             <div class="brand-image">
               <img
-                src="./images/brand6.png"
-                alt="Logo clientes 5"
+                loading="lazy" decoding="async" src="./images/brand6.png"
+                alt="Logo do cliente"
                 class="brand-img"
               />
-              <br />
               <span class="title-img">FedEx Corporation</span>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- Sessão Reviews -->
+      <!-- Seção Reviews -->
       <section class="section review" id="review">
         <div class="review-container container">
           <div class="review-text">
@@ -433,7 +457,7 @@
               <div class="swiper-wrapper">
                 <div class="depoin-content swiper-slide flex">
                   <img
-                    src="./images/profile1.jpg"
+                    loading="lazy" decoding="async" src="./images/profile1.jpg"
                     alt="Foto de perfil 1"
                     class="review-img"
                   />
@@ -449,7 +473,7 @@
                 </div>
                 <div class="depoin-content swiper-slide flex">
                   <img
-                    src="./images/profile2.jpg"
+                    loading="lazy" decoding="async" src="./images/profile2.jpg"
                     alt="Foto de perfil 2"
                     class="review-img"
                   />
@@ -466,7 +490,7 @@
                 </div>
                 <div class="depoin-content swiper-slide flex">
                   <img
-                    src="./images/profile3.jpg"
+                    loading="lazy" decoding="async" src="./images/profile3.jpg"
                     alt="Foto de perfil 3"
                     class="review-img"
                   />
@@ -482,7 +506,7 @@
                 </div>
                 <div class="depoin-content swiper-slide flex">
                   <img
-                    src="./images/profile4.jpg"
+                    loading="lazy" decoding="async" src="./images/profile4.jpg"
                     alt="Foto de perfil 4"
                     class="review-img"
                   />
@@ -505,8 +529,7 @@
           </div>
         </div>
       </section>
-
-      <!-- Sessão Newsletter -->
+      <!-- Seção Newsletter -->
       <section class="section newsletter" id="news-contact">
         <div class="newsletter-container container">
           <a href="#" class="logo-content">
@@ -516,43 +539,35 @@
           <p class="sectionLetter-description">
             Quer saber mais sobre nossos projetos, eventos e oportunidades?
             <br/>
-            Cadastre-se com seu e-mail e receba atualizações diretamente na sua
-            caixa de entrada. Juntos, podemos transformar vidas!
+            Juntos, podemos transformar vidas!
           </p>
-          <div class="newsletter-inputBox">
-            <input
-              type="email"
-              placeholder="email@exemplo.com"
-              class="newsletter-input"
-            />
-            <button class="button newsletter-button">Inscreva-se</button>
-          </div>
+          <p class="newsletter-note">Entre em contato para manifestar interesse em receber novidades.</p>
+          <a href="#contact-container" class="button">Tenho interesse</a>
           <div class="newsletter media-icons">
             <a
               href="https://www.instagram.com/arena.saude.lazer/"
               target="_blank"
-              ><i class="fa-brands fa-instagram"></i
+               rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i
             ></a>
             <a
               href="https://www.facebook.com/arena.saude.lazer/?locale=pt_BR"
               target="_blank"
-              ><i class="fa-brands fa-facebook"></i
+               rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i
             ></a>
             <a
               href="https://api.whatsapp.com/send/?phone=5571988333190&text&type=phone_number&app_absent=0"
               target="_blank"
-              ><i class="fa-brands fa-whatsapp"></i
+               rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i
             ></a>
             <a
               href="https://www.linkedin.com/in/arena-sa%C3%BAde-e-lazer-827a041b4/?originalSubdomain=br"
               target="_blank"
-              ><i class="fa-brands fa-linkedin"></i
+               rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i
             ></a>
           </div>
         </div>
       </section>
-
-      <!-- Sessão Contact -->
+      <!-- Seção Contact -->
       <section class="contact-container container" id="contact-container">
         <div class="contact-content">
           <div class="contact-text">
@@ -560,58 +575,54 @@
             <h2 class="contact-title">Estamos aqui para ajudar!</h2>
           </div>
           <div class="contact-forms">
-            <form id="form-contato" class="formulario-contato" style="max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem;" action="https://formsubmit.co/kamiseara14@gmail.com" method="POST">
-
-              <!-- Mensagem automática -->
-              <input type="hidden" name="_autoresponse" value="Olá! Recebemos sua mensagem. Em breve entraremos em contato.">
-              <!-- Sem captcha -->
-              <input type="hidden" name="_captcha" value="false">
+            <form id="form-contato" class="formulario-contato" method="post">
+              <!-- Proteção contra bots -->
+              <div class="honeypot" aria-hidden="true">
+                  <label for="website">Deixe este campo vazio</label>
+                  <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
 
               <h2 class="subtitle">Fale com a gente</h2>
-
               <!-- Nome -->
               <label for="nome">Nome completo:</label>
-              <input type="text" id="nome" name="nome" class="input" placeholder="Seu nome" required>
-
+              <input type="text" id="nome" name="nome" autocomplete="name" maxlength="120" class="input" placeholder="Seu nome" required>
               <!-- E-mail -->
               <label for="email">E-mail:</label>
-              <input type="email" id="email" name="_replyto" class="input" placeholder="email@exemplo.com" required>
-
+              <input type="email" id="email" name="email" autocomplete="email" maxlength="254" class="input" placeholder="email@exemplo.com" required>
               <!-- Motivo do contato -->
               <label for="motivo">Motivo do contato:</label>
               <select id="motivo" name="motivo" class="input" required>
                 <option value="">Selecione...</option>
                 <option value="informacao">Solicitação de informações</option>
                 <option value="parceria">Proposta de parceria</option>
-                <option value="elogi">Elogio</option>
+                <option value="elogio">Elogio</option>
                 <option value="reclamacao">Reclamação</option>
                 <option value="outro">Outro</option>
               </select>
-
               <!-- Como conheceu -->
-              <label>Como você conheceu a Arena Saúde e Lazer?</label>
-              <div class="flex" style="gap: 1rem; flex-wrap: wrap;">
+              <fieldset>
+                <legend>Como você conheceu a Arena Saúde e Lazer?</legend>
+              <div class="flex">
                 <label><input type="radio" name="origem" value="google" /> Google</label>
                 <label><input type="radio" name="origem" value="instagram" /> Instagram</label>
                 <label><input type="radio" name="origem" value="indicado" /> Indicação de amigo</label>
                 <label><input type="radio" name="origem" value="outro" /> Outro</label>
               </div>
-
+</fieldset>
               <!-- Mensagem -->
               <label for="mensagem">Mensagem:</label>
-              <textarea id="mensagem" name="mensagem" class="input" rows="6" placeholder="Escreva aqui sua mensagem..." required></textarea>
-
+              <textarea id="mensagem" name="mensagem" minlength="10" maxlength="3000" class="input" rows="6" placeholder="Escreva aqui sua mensagem..." required></textarea>
               <!-- Botões -->
-              <div class="flex" style="gap: 1rem;">
-                <button type="submit" class="button">Enviar</button>
-                <button type="reset" class="button" style="background-color: #ccc; color: #333;">Apagar</button>
+              <div class="flex">
+                <button type="submit" class="button">Enviar mensagem</button>
+                <button type="reset" class="button">Apagar</button>
               </div>
+              <p id="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
         </div>
       </section>
-
-      <!-- Sessão Footer -->
+      <!-- Seção Footer -->
       <footer class="section footer">
         <div class="home container">
           <div class="footer-content">
@@ -647,7 +658,7 @@
                   href="https://www.facebook.com/arena.saude.lazer/?locale=pt_BR"
                   class="footer-link"
                   target="_blank"
-                  >Facebook</a
+                   rel="noopener noreferrer">Facebook</a
                 >
               </li>
               <li>
@@ -655,7 +666,7 @@
                   href="https://www.instagram.com/arena.saude.lazer/"
                   class="footer-link"
                   target="_blank"
-                  >Instagram</a
+                   rel="noopener noreferrer">Instagram</a
                 >
               </li>
               <li>
@@ -663,7 +674,7 @@
                   href="https://www.linkedin.com/in/arena-sa%C3%BAde-e-lazer-827a041b4/?originalSubdomain=br"
                   class="footer-link"
                   target="_blank"
-                  >LinkedIn</a
+                   rel="noopener noreferrer">LinkedIn</a
                 >
               </li>
             </ul>
@@ -683,24 +694,18 @@
           Gabriel Silva. <br/>Todos os direitos reservados.
         </div>
       </footer>
-
       <!-- Rolagem para cima -->
-      <a href="#home" class="scrollUp-btn flex">
+      <a href="#home" class="scrollUp-btn flex" aria-label="Voltar ao início">
         <i class="fa-solid fa-arrow-up scrollUp-icon"></i>
       </a>
     </main>
-
     <!-- Swiper JS link -->
     <script src="./js/swiper-bundle.min.js"></script>
-
     <!-- Scroll Reveal -->
     <script src="./css/scrollreveal.min.js"></script>
-
     <!-- JavaScript link -->
-    <script src="js/script.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="./js/script.js"></script>
 
-    <!-- SweetAlert2 -->
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    
   </body>
 </html>

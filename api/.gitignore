@@ -1,0 +1,10 @@
+# Dependências
+node_modules/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
